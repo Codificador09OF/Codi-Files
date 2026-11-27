@@ -1,0 +1,306 @@
+
+*{
+    box-sizing: border-box;
+    
+}
+
+main{
+   max-width: 1400px;
+   margin: auto;
+
+}
+
+h1 {
+    font-size: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #B5B5B5;
+    display: flex;
+    justify-content: center;
+}
+
+h2 {
+    font-size: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #B5B5B5;
+    
+}
+
+h3 {
+    font-size: 80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #B5B5B5;
+    
+}
+
+h4 {
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    color: #B5B5B5;
+}
+
+body {
+    margin-top: 150px;
+    background-color: #242424;
+    
+}
+
+p {
+    font-size: 30px;
+    font-family: Arial;
+    font-weight: bold;
+    color: #B5B5B5;
+}
+
+li{
+    margin-bottom: 15px;
+    
+}
+
+ul{
+    margin-right: 40px;
+
+}
+
+ol{
+    margin-right: 40px;
+
+}
+
+section{
+    margin-left: -200px;
+    margin-right: -200px;
+    margin-top: 60px;
+    padding-top: 1px;
+    padding-left: 210px;
+    padding-bottom: 50px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+
+    background-color: #0a0a0a;
+    border-bottom: 5px solid #300000;
+
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px;
+    height: 90px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+ }
+
+.select {
+    color: #EDDD0C !important;
+}
+
+.sub{
+    text-decoration: underline;
+}
+
+
+.hero-text{
+    font-size: 35px;
+
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+
+.sc1{
+    background-color: black;
+    margin-left: -252px;
+    margin-right: -252px;
+    
+}
+
+.sc2 {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    margin-left: -252px;
+    margin-right: -252px;
+    
+}
+
+.sc2 img{
+    width: 300px;
+    border-radius: 10px;
+
+}
+
+.sc3 {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    margin-left: -252px;
+    margin-right: -252px;
+}
+
+.sc3 img{
+   
+
+}
+
+.txt{
+    display: block;
+    flex: 1;
+    margin-left: 165px;
+}
+
+.t {
+    font-size: 30px;
+    font-family: Arial;
+    color: #B5B5B5;
+}
+
+.t2{
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Arial;
+    color: #B5B5B5;
+
+}
+
+.ig{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    letter-spacing: 1px;
+    
+}
+
+.m{
+   margin-right: 100px;
+   
+   
+}
+
+.r{
+    color: red;
+    text-decoration: underline;
+
+}
+
+.l{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.p_i{
+    font-size: 35px;
+}
+
+.campo{
+    display: inline-block;
+    width: 285px;
+
+}
+
+.link{
+    color: red;
+    font-size: 50px;
+    text-decoration: underline;
+    font-family: 'Bell MT';
+    margin-left: 5px;
+}
+
+.link2 {
+    margin-top: 30px;
+    color: red;
+    font-size: 30px;
+    text-decoration: underline;
+    font-family: 'Bell MT';
+}
+
+.footer {
+    background-color: #0a0a0a;
+    color: #B5B5B5;
+    text-align: center;
+    padding: 35px;
+    border-top: 6px solid #300000;
+    margin-top: 50px;
+    margin-bottom: -20px;
+    margin-left: -8px;
+    margin-right: -8px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.dropdown{
+    position: relative;
+
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    
+
+    top: 100%;
+    left: 0;
+
+    background-color: #0a0a0a;
+    border: 3px solid #300000;
+
+    min-width: 170px;
+
+ 
+}
+
+.dropdown-content a{
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+
+    transition: all 0.2s ease;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+
+}
+
+.dropdown-content a:hover{
+    background-color: #1a1a1a;
+    color: #EDDD0C;
+}
+
+.img_prs{
+    border: 8px solid #300000;
+    border-radius: 10px;
+    transform: scale(1.1);
+}
+
+.img_v{
+    height: 500px;
+    margin-right: 60px;
+    transform: translate(0px, 100px) scale(1.5);
+
+    border: 5px solid #300000;
+    border-radius: 10px;
+}
